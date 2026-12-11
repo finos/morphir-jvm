@@ -95,7 +95,7 @@ object Deps {
     }
 
     case object typesafe {
-      val `scala-logging` = ivy"com.typesafe.scala-logging::scala-logging::3.9.6"
+      val `scala-logging` = ivy"com.typesafe.scala-logging::scala-logging::4.0.0"
     }
   }
   case object dev {
